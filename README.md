@@ -17,7 +17,7 @@ J2CJ 是一个基于AST转换的 Java 到 Cangjie 源码转换工具，期望对
 
 ## 使用说明
 
-推荐使用 IDE 插件，J2CJ 的 IDE 插件从 [这里](https://gitcode.com/Cangjie-SIG/j2cj/releases) 下载
+推荐使用 IDE 插件，J2CJ 的 IDE 插件(j2cj-plugin-xxx.zip)从 [这里](https://gitcode.com/Cangjie-SIG/j2cj/releases) 下载
 
 J2CJ IDE 插件支持 Intellij IDEA 和 Android Studio
 
