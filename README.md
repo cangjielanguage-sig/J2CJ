@@ -14,17 +14,10 @@ J2CJ 是一个基于AST转换的 Java 到 Cangjie 源码转换工具，期望对
 
 从 [这里](https://gitcode.com/Cangjie-SIG/j2cj/releases) 获取最新和历史版本
 
-J2CJ 的最新版本是 `1.6.1`，包含如下特性：
-
- - 为 IntelliJ IDEA 插件引入高级选项
- - 修复 CJMAP 生成
- - 修复内部类中 final 变量的用法
- - 检测Android翻译并使用Android的映射。
- - 为 android.text.TextUtils、android.content.SharedPreferences、android.util.Pair、android.util.ArrayMap、android.util.ArraySet、android.util.LongSparseArray、android.util.SparseArray、android.util.SparseBooleanArray、android.util.SparseIntArray、android.util.SparseLongArray、android.database.sqlite.SQLiteDatabase、android.database.Cursor 添加默认映射
 
 ## 使用说明
 
-推荐使用 IDE 插件，J2CJ 的 IDE 插件从 [这里](https://gitcode.com/Cangjie-SIG/j2cj/releases/download/1.6.1-0.53/j2cj-plugin-0.0.7.zip) 下载
+推荐使用 IDE 插件，J2CJ 的 IDE 插件从 [这里](https://gitcode.com/Cangjie-SIG/j2cj/releases) 下载
 
 J2CJ IDE 插件支持 Intellij IDEA 和 Android Studio
 
